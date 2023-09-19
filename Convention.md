@@ -66,6 +66,12 @@ footer[optional]
 
 # PR guideline
 
+```
+[#<issueNumber>] <title>
+
+<PR Template>
+```
+
 - 작업을 완료한 후, 요청한다. (단, 불가피한 경우 작업 중(WIP)임을 명시한다.)
 - 프로젝트 convention을 준수한다.
 - 최대한 작은 단위로 구분한다. (1000line 이하)
