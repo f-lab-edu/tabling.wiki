@@ -24,6 +24,11 @@
 * IntelliJ Fomatter 적용
 * Checkstyle 적용
 
+# builder pattern
+
+* 매개변수가 3개 이상일 경우 적용
+* 매개변수가 2개라도 타입이 같다면 적용
+
 # commit message
 
 **기본적으로 한글로 작성하며, 간단한 명사의 경우 영어를 사용할 수 있다.**
