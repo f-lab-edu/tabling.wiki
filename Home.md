@@ -15,7 +15,7 @@
 * [Redis를 활용해 세션 불일치 현상 해결](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#redis%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%B4-%EC%84%B8%EC%85%98-%EB%B6%88%EC%9D%BC%EC%B9%98-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0)
 
 ## 트레이드 오프 및 고찰
-* [더 나은 테스트를 위한 고민](https://github.com/f-lab-edu/tabling/wiki/%EB%8D%94-%EB%82%98%EC%9D%80-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B3%A0%EB%AF%BC)
+* [테스트 커버리지 비율 80%를 달성한 후 생긴 고민](https://github.com/f-lab-edu/tabling/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80-%EB%B9%84%EC%9C%A8-80%25%EB%A5%BC-%EB%8B%AC%EC%84%B1%ED%95%9C-%ED%9B%84-%EC%83%9D%EA%B8%B4-%EA%B3%A0%EB%AF%BC)
 * [DTO 관리 전략: 외부 클래스와 정적 중접 클래스](https://github.com/f-lab-edu/tabling/wiki/DTO-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5:-%EC%99%B8%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EC%A0%95%EC%A0%81-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4)
 * [클라이언트에 의존하지 않는 API 설계](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90-%EC%9D%98%EC%A1%B4%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-api-%EC%84%A4%EA%B3%84)
 * [로그 패턴: 일관성 vs 명확성](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#%EB%A1%9C%EA%B7%B8-%ED%8C%A8%ED%84%B4-%EC%9D%BC%EA%B4%80%EC%84%B1-vs-%EB%AA%85%ED%99%95%EC%84%B1)
