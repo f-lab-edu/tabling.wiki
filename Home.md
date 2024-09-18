@@ -16,8 +16,8 @@
 
 ## 트레이드 오프 및 고찰
 * [테스트 전략: Mockist vs Classicist](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5-mockist-vs-classicist)
+* [DTO 관리 전략: 외부 클래스와 정적 중접 클래스](https://github.com/f-lab-edu/tabling/wiki/DTO-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5:-%EC%99%B8%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EC%A0%95%EC%A0%81-%EC%A4%91%EC%B2%A9-%ED%81%B4%EB%9E%98%EC%8A%A4)
 * [클라이언트에 의존하지 않는 API 설계](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90-%EC%9D%98%EC%A1%B4%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-api-%EC%84%A4%EA%B3%84)
-* [DTO 관리 전략: 외부 클래스 vs 정적 중접 클래스](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#dto-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5-%EC%99%B8%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4-vs-%EC%A0%95%EC%A0%81-%EC%A4%91%EC%A0%91-%ED%81%B4%EB%9E%98%EC%8A%A4)
 * [로그 패턴: 일관성 vs 명확성](https://github.com/f-lab-edu/tabling/wiki/troubleshooting#%EB%A1%9C%EA%B7%B8-%ED%8C%A8%ED%84%B4-%EC%9D%BC%EA%B4%80%EC%84%B1-vs-%EB%AA%85%ED%99%95%EC%84%B1)
 
 ## 브랜치 전략
