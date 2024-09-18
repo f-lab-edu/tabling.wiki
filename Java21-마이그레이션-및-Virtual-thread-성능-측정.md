@@ -1,7 +1,7 @@
 # 개요
 
 * 새로운 Java LTS 버전이 출시됨에 따라 마이그레이션을 결정한다.
-* Java21의 주요 기능인 Virtual thread를 적용해보고, Platform thread와 어떤 차이가 있는지 알아본다.
+* Java21의 주요 기능인 Virtual thread를 적용해보고, Platform thread와 성능을 비교해본다.
 
 <br>
 <br>
