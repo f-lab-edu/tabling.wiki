@@ -76,34 +76,49 @@ distributionUrl=https\://services.gradle.org/distributions/gradle-8.8-bin.zip
 ### 테스트 환경
 
 #### 하드웨어
+
+```
 * CPU
   * Intel(R) Core(TM)i7-11600H @ 2.90GHz
   * 코어: 6
   * 논리 프로세서: 12
 * 메모리: 32.0GB (RAM)
+```
 
 #### 소프트웨어
+
+```
 * OS: Windows 10
 * JVM
   * JDK: Eclipse Temurin 21.0.3
   * GC: G1 GC
   * 힙 크기: 최소 8MB, 초기 508MB, 최대 8,128MB
+```
 
 #### 애플리케이션 환경
+
+```
 * Virtual Threads: On / Off
 * Tomcat thread
   * min-spare: 10
   * max: 200
 * HikariCP maximum-pool-size: 140
+```
 
 #### 데이터베이스 환경
+
+```
 * DB: MySQL 8.0.38
 * max-connections: 151
+```
 
 #### 테스트 세부 사항
+
+```
 * 테스트 도구: k6
 * 가상 유저: 150
 * 지속 시간: 60s
+```
 
 <br>
 
